@@ -47,6 +47,7 @@ wx.imgLoad("http://imgurl",function(width,height){
 ###String和Json相互转换
 
 wx.stringToJson
+
 wx.jsonToString
 
 ***
