@@ -1,1 +1,10 @@
-Welcome to the jsframework wiki!
++ [主文件](https://github.com/ninetowns/jsframework/wiki/wx)  提供基础功能以及一些工具
++ [cookie](https://github.com/ninetowns/jsframework/wiki/cookie) 读写cookie
++ [deferred](https://github.com/ninetowns/jsframework/wiki/deferred) 解决回调混乱
++ [倒计时](https://github.com/ninetowns/jsframework/wiki/倒计时) 倒计时控件
++ [弹出](https://github.com/ninetowns/jsframework/wiki/弹出) alert、confirm、pop
++ [懒加载](https://github.com/ninetowns/jsframework/wiki/懒加载) 图片懒加载
++ [数据发送](https://github.com/ninetowns/jsframework/wiki/数据发送) sendData
++ [文件上传](https://github.com/ninetowns/jsframework/wiki/文件上传) 上传文件或图片
++ [模板引擎](https://github.com/ninetowns/jsframework/wiki/模板引擎) 将数据和模板结合
++ [表单验证](https://github.com/ninetowns/jsframework/wiki/表单验证) 提供最为简便的表单验证方法
